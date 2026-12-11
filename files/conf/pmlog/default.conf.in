@@ -12,6 +12,16 @@
 			]
 		},
 	        {
+			"name" : "libpalmsocket",
+			"level" : "notice",
+			"logProcessIds" : false,
+			"logThreadIds" : false,
+			"logToConsole" : false,
+			"rules" : [
+				{"filter" : "*.*", "output" : "stdlog"}
+			]
+		},
+	        {
 			"name" : "legacy-log",
 			"level" : "debug",
 			"logProcessIds" : false,
